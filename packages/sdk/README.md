@@ -3,9 +3,6 @@
 TypeScript client for [Region Fetch](https://regionfetch.dev) — paid
 geo-targeted web retrieval with signed Ed25519 receipts.
 
-> **Pre-release.** Not yet published to npm. Build from source:
-> <https://github.com/regionfetch/regionfetch>
-
 ```bash
 npm install regionfetch
 ```
