@@ -4,9 +4,6 @@ MCP server for [Region Fetch](https://regionfetch.dev) — fetch a public HTTPS
 URL as a visitor in a specific country would see it, with a signed Ed25519
 receipt proving where the retrieval came from.
 
-> **Pre-release.** Not yet published to npm. Build from source:
-> <https://github.com/regionfetch/regionfetch>
-
 ```bash
 npx -y regionfetch-mcp
 ```

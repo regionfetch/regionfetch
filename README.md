@@ -4,10 +4,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D20.11-brightgreen.svg)](https://nodejs.org)
 
-> **Pre-release.** Neither package is published to npm yet, so the install
-> commands below do not work today — build from source (see
-> [Development](#development)). The hosted API at `regionfetch.dev` is live.
-
 Fetch a public HTTPS URL as a visitor in a specific country would see it, and get
 a signed receipt proving where the retrieval actually came from.
 
